@@ -39,14 +39,10 @@ app.get('/widget/test', (req, res) => {
   <title>HBL AI Support</title>
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <style>
-    body { font-family: 'Sora', sans-serif; margin: 0; min-height: 100vh; background: linear-gradient(135deg,#f0f7f2,#e8f5e9); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; }
-    h1 { color: #00837B; font-size: 1.5rem; font-weight: 700; }
-    p { color: #555; max-width: 440px; text-align: center; line-height: 1.55; font-weight: 400; }
+    body { font-family: 'Sora', sans-serif; margin: 0; min-height: 100vh; background: linear-gradient(135deg,#f0f7f2,#e8f5e9); }
   </style>
 </head>
 <body>
-  <h1>HBL AI Customer Support Assistant</h1>
-  <p>RAG-based banking assistant. Use the chat bubble to ask about accounts, cards, complaints, and transactions.</p>
   <script>window.HBLConfig = { apiBase: '${backendUrl}/api/widget', mock: false };</script>
   <script src="${backendUrl}/widget.js"></script>
 </body>
