@@ -1,0 +1,50 @@
+[
+  {
+    "title": "HBL Contact & Helpline",
+    "url": "https://www.hbl.com/about-us/contact-us/",
+    "scrapedAt": "2026-01-01T00:00:00.000Z",
+    "content": "HBL Customer Services Helpline: 021-111-425-425 (24/7). For complaints and general banking queries, customers can call the helpline, visit any HBL branch nationwide, or use HBL's official website at hbl.com. HBL provides customer support for accounts, cards, digital banking, loans, and other banking services. Branch locator is available on the HBL website."
+  },
+  {
+    "title": "HBL Complaint Handling",
+    "url": "https://www.hbl.com/about-us/",
+    "scrapedAt": "2026-01-01T00:00:00.000Z",
+    "content": "HBL is committed to resolving customer complaints promptly. Customers may register complaints through the 24/7 helpline at 021-111-425-425, by visiting any HBL branch, or through official HBL digital channels where available. When filing a complaint, provide your account number (if applicable), CNIC, a clear description of the issue, and relevant transaction details. HBL follows internal dispute resolution procedures and regulatory guidelines for banking complaints in Pakistan."
+  },
+  {
+    "title": "HBL Debit & Credit Cards",
+    "url": "https://www.hbl.com/personal/cards/",
+    "scrapedAt": "2026-01-01T00:00:00.000Z",
+    "content": "HBL offers a range of debit and credit cards for personal banking customers. If your HBL debit or credit card is not working, declined, blocked, or inactive: call **021-111-425-425** immediately to block a lost, stolen, or compromised card. For PIN problems or forgotten PIN, visit an HBL branch with your valid CNIC. New or inactive cards can be activated at HBL branches with CNIC. For card replacement, visit your nearest HBL branch with original CNIC. If the card fails at ATM or POS, check that the card is active and undamaged, then contact the helpline or branch if the issue continues. Report unauthorized card transactions within 45 days of the transaction date."
+  },
+  {
+    "title": "HBL Debit Card Troubleshooting",
+    "url": "https://www.hbl.com/personal/cards/",
+    "scrapedAt": "2026-01-01T00:00:00.000Z",
+    "content": "Common HBL debit card problems and what to do: Card not working at ATM or shop - confirm the card is active, not expired, and the chip is not damaged; try another HBL or partner ATM; if still declined, call 021-111-425-425 or visit a branch. Lost or stolen card - block immediately by calling 021-111-425-425 (24/7). Forgot PIN or wrong PIN attempts - visit an HBL branch with CNIC for PIN reset or card services. Card not activated - activation is handled at HBL branches with valid CNIC. Damaged or faulty card - request replacement at any HBL branch with CNIC."
+  },
+  {
+    "title": "HBL Account Opening",
+    "url": "https://www.hbl.com/personal/accounts/",
+    "scrapedAt": "2026-01-01T00:00:00.000Z",
+    "content": "HBL offers various account types including current accounts, savings accounts, and specialized deposit products. To open an account, visit an HBL branch with your original CNIC, proof of income or employment where required, and completed account opening forms. Minimum balance requirements vary by account type. HBL also offers digital account opening options through official channels listed on hbl.com. Account holders can access services through branches, ATMs, phone banking, and HBL digital/mobile banking."
+  },
+  {
+    "title": "HBL Digital Banking",
+    "url": "https://www.hbl.com/personal/digital-banking/",
+    "scrapedAt": "2026-01-01T00:00:00.000Z",
+    "content": "HBL Digital Banking allows customers to manage accounts, transfer funds, pay bills, and access banking services online. For login issues, password reset, or mobile app problems, contact HBL helpline at 021-111-425-425 or visit a branch. Never share your OTP, PIN, or passwords with anyone. HBL will never ask for your full credentials via phone or SMS. Report suspicious messages or phishing attempts to HBL immediately."
+  },
+  {
+    "title": "HBL Transaction Disputes",
+    "url": "https://www.hbl.com/help/",
+    "scrapedAt": "2026-01-01T00:00:00.000Z",
+    "content": "For disputed or failed transactions, customers should note the transaction date, amount, reference number, and channel used (ATM, POS, online transfer, etc.). Contact HBL within 45 days to initiate a dispute investigation. HBL will review transaction records and respond according to its policies and applicable regulations. For urgent unauthorized transactions, block affected cards immediately and file a complaint through the helpline or branch."
+  },
+  {
+    "title": "HBL About — Habib Bank Limited",
+    "url": "https://www.hbl.com/about-us/",
+    "scrapedAt": "2026-01-01T00:00:00.000Z",
+    "content": "Habib Bank Limited (HBL) is one of Pakistan's largest banks, offering personal, business, corporate, and international banking services. HBL operates an extensive branch and ATM network across Pakistan. Public information about products, services, policies, and contact details is available on the official website hbl.com. This chatbot uses only publicly available information and does not access real customer accounts."
+  }
+]

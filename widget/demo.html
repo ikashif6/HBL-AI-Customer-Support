@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HBL AI Customer Support</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Sora', sans-serif;
+      background: linear-gradient(135deg, #f0f7f2 0%, #e8f5e9 50%, #f5f5f5 100%);
+      min-height: 100vh;
+      color: #1a1a1a;
+    }
+    .hero {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 24px 120px;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #00837B;
+      margin-bottom: 12px;
+      line-height: 1.25;
+    }
+    .subtitle {
+      font-size: 1.05rem;
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+    .hint {
+      margin-top: 32px;
+      font-size: 0.85rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>HBL AI Customer Support Assistant</h1>
+    <p class="subtitle">
+      RAG-based chatbot using publicly available information from
+      <a href="https://www.hbl.com" target="_blank" rel="noopener" style="color:#00837B">hbl.com</a>.
+      Click the chat bubble in the bottom-right corner to start.
+    </p>
+    <p class="hint">Mock mode is enabled for this demo page.</p>
+  </div>
+
+  <script>
+    window.HBLConfig = {
+      mock: true,
+      apiBase: 'http://localhost:3001/api/widget',
+      logoUrl: './assets/logo.png',
+      faviconUrl: './assets/favicon.png',
+    };
+  </script>
+  <script src="./dist/widget.js"></script>
+</body>
+</html>

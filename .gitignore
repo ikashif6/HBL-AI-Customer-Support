@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local project files (do not publish)
+.cursor/
+PROJECT_CONTEXT.md
+.agent-transcripts/
+README.md
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# Build cache (keep widget/dist for deployment)
+.vite/
