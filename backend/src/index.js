@@ -8,6 +8,13 @@ const hblRag = require('./services/hblRagService');
 const app = express();
 const PORT = process.env.PORT || 3001;
 
+function getBackendUrl(req) {
+  if (process.env.BACKEND_URL) return process.env.BACKEND_URL.replace(/\/$/, '');
+  if (process.env.VERCEL_URL) return `https://${process.env.VERCEL_URL}`;
+  if (req) return `${req.protocol}://${req.get('host')}`;
+  return `http://localhost:${PORT}`;
+}
+
 app.use(cors({ origin: true }));
 app.use(express.json());
 
@@ -29,7 +36,7 @@ app.get('/favicon.png', (req, res) => {
 app.use('/widget/assets', express.static(path.resolve(__dirname, '../../widget/assets')));
 
 app.get('/widget/test', (req, res) => {
-  const backendUrl = process.env.BACKEND_URL || `http://localhost:${PORT}`;
+  const backendUrl = getBackendUrl(req);
   res.set('Content-Type', 'text/html');
   res.send(`<!DOCTYPE html>
 <html lang="en">
@@ -64,11 +71,14 @@ app.get('/', (req, res) => {
   });
 });
 
-app.listen(PORT, () => {
-  const chunks = hblRag.loadChunks();
-  console.log(`HBL backend running on http://localhost:${PORT}`);
-  console.log(`Knowledge base: ${chunks.length} chunks loaded`);
-  console.log(`Demo: http://localhost:${PORT}/widget/test`);
-});
+const chunks = hblRag.loadChunks();
+
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`HBL backend running on http://localhost:${PORT}`);
+    console.log(`Knowledge base: ${chunks.length} chunks loaded`);
+    console.log(`Demo: http://localhost:${PORT}/widget/test`);
+  });
+}
 
 module.exports = app;

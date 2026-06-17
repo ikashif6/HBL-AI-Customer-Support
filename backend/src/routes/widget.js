@@ -28,8 +28,14 @@ function fail(res, message, status = 400) {
   res.status(status).json({ success: false, message });
 }
 
+function getBackendUrl(req) {
+  if (process.env.BACKEND_URL) return process.env.BACKEND_URL.replace(/\/$/, '');
+  if (process.env.VERCEL_URL) return `https://${process.env.VERCEL_URL}`;
+  return `${req.protocol}://${req.get('host')}`;
+}
+
 function getConfig(req, res) {
-  const backendUrl = process.env.BACKEND_URL || `${req.protocol}://${req.get('host')}`;
+  const backendUrl = getBackendUrl(req);
   ok(res, {
     ...WIDGET_CONFIG,
     logoUrl: `${backendUrl}/logo.png`,
