@@ -10,8 +10,11 @@ const PORT = process.env.PORT || 3001;
 
 function getBackendUrl(req) {
   if (process.env.BACKEND_URL) return process.env.BACKEND_URL.replace(/\/$/, '');
+  if (req) {
+    const proto = req.get('x-forwarded-proto') || req.protocol || 'https';
+    return `${proto}://${req.get('host')}`;
+  }
   if (process.env.VERCEL_URL) return `https://${process.env.VERCEL_URL}`;
-  if (req) return `${req.protocol}://${req.get('host')}`;
   return `http://localhost:${PORT}`;
 }
 

@@ -30,8 +30,8 @@ function fail(res, message, status = 400) {
 
 function getBackendUrl(req) {
   if (process.env.BACKEND_URL) return process.env.BACKEND_URL.replace(/\/$/, '');
-  if (process.env.VERCEL_URL) return `https://${process.env.VERCEL_URL}`;
-  return `${req.protocol}://${req.get('host')}`;
+  const proto = req.get('x-forwarded-proto') || req.protocol || 'https';
+  return `${proto}://${req.get('host')}`;
 }
 
 function getConfig(req, res) {
